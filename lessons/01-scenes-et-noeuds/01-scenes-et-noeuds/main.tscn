@@ -1,14 +1,24 @@
 [gd_scene format=3 uid="uid://dcwicoxgt88v2"]
 
 [ext_resource type="Texture2D" uid="uid://dccw1j4kapvox" path="res://icon.svg" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://cd8riagdb5p3j" path="res://item.tscn" id="2_0xm2m"]
 
 [node name="Main" type="Node2D" unique_id=1056501504]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1083885023]
-position = Vector2(74, 90)
+position = Vector2(252, 198)
 texture = ExtResource("1_ig7tw")
 
 [node name="Label" type="Label" parent="." unique_id=556984785]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = 198.0
+offset_top = 92.0
+offset_right = 306.0
+offset_bottom = 115.0
 text = "This is a Label"
+metadata/_edit_use_anchors_ = true
+
+[node name="Item" parent="." unique_id=1044706164 instance=ExtResource("2_0xm2m")]
+position = Vector2(104, 106)
+
+[node name="Item2" parent="." unique_id=1707095617 instance=ExtResource("2_0xm2m")]
+position = Vector2(408, 129)
