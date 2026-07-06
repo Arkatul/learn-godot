@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dcwicoxgt88v2"]
+
+[ext_resource type="Texture2D" uid="uid://dccw1j4kapvox" path="res://icon.svg" id="1_ig7tw"]
+
+[node name="Main" type="Node2D" unique_id=1056501504]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1083885023]
+position = Vector2(74, 90)
+texture = ExtResource("1_ig7tw")
+
+[node name="Label" type="Label" parent="." unique_id=556984785]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "This is a Label"
