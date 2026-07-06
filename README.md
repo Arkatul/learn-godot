@@ -6,4 +6,5 @@ Dépôt d'apprentissage progressif de Godot Engine / GDScript, piloté par Claud
 
 | # | Sujet | Branche | Statut |
 |---|-------|---------|--------|
-| 01 | Scènes, nœuds, hiérarchie | `lecon/01-scenes-et-noeuds` | en cours |
+| 01 | Scènes, nœuds, hiérarchie | `lecon/01-scenes-et-noeuds` | terminé |
+| 02 | Scripts GDScript, cycle de vie | `lecon/02-scripts-gdscript` | en cours |
